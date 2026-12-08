@@ -10,12 +10,12 @@ I focus on backend systems, automation architecture, and agentic workflows that 
 - **System Simplicity:** Prioritizing static analysis, strict boundaries, and postmortems to catch false greens early.
 
 #### Recent Technical Notes
-- [CQRS is the Secret Weapon for LLM Agents](https://savvas.alexandrou.eu/2026/07/07/cqrs-is-the-secret-weapon-for-llm-agents/)
-- [Cutting Agent Context Bloat with Automated Retrospectives](https://savvas.alexandrou.eu/2026/10/01/cutting-agent-context-bloat-with-automated-retrospectives/)
-- [The Attention Economics of Automation](https://savvas.alexandrou.eu/2026/09/17/the-attention-economics-of-automation/)
-- [Modern Tooling and Minimalism](https://savvas.alexandrou.eu/2026/10/02/modern-tooling-and-minimalism/)
+- [Happy-Path Finance: Auditing 65 AI Workflows in n8n](https://savvas.alexandrou.eu/2026/12/08/auditing-65-ai-finance-workflows-in-n8n/?utm_source=github&utm_medium=readme&utm_campaign=github-profile)
+- [Revisiting an 8-Year-Old Cyprus Street Names Script](https://savvas.alexandrou.eu/2026/12/05/revisiting-the-cyprus-street-names-pipeline/?utm_source=github&utm_medium=readme&utm_campaign=github-profile)
+- [The Falsification Audit: Metrics That Catch Failure](https://savvas.alexandrou.eu/2026/12/03/the-falsification-audit/?utm_source=github&utm_medium=readme&utm_campaign=github-profile)
+- [Evaluating Prompts When Decimals Cost Thousands](https://savvas.alexandrou.eu/2026/11/06/evaluating-prompts-when-decimals-cost-thousands/?utm_source=github&utm_medium=readme&utm_campaign=github-profile)
 
 #### Connect
-- **Website & Notes:** [savvas.alexandrou.eu](https://savvas.alexandrou.eu)
+- **Website & Notes:** [savvas.alexandrou.eu](https://savvas.alexandrou.eu/?utm_source=github&utm_medium=readme&utm_campaign=github-profile)
 - **LinkedIn:** [linkedin.com/in/savvasal](https://www.linkedin.com/in/savvasal)
 - **Email:** savvas@alexandrou.eu
